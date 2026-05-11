@@ -1,0 +1,12 @@
+[Unit]
+Description=OpenAuto (Android Auto head unit)
+After=graphical-session.target
+
+[Service]
+Type=simple
+ExecStart=%h/openauto_build/autoapp
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target
